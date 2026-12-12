@@ -55,12 +55,15 @@ function App() {
           marginLeft: isSidebarOpen ? "210px" : "10px",
           padding: "5px",
           transition: "margin-left 0.3s ease",
+          overflowX: "auto",
+          whiteSpace: "nowrap"
         }}
       >
         <Suspense
           fallback={<h3 style={{ textAlign: "center" }}>⏳ Loading Page...</h3>}
         >
           <Routes>
+            route sect
             <Route path="login" element={<Login />} />
             <Route path="logout" element={<Logout />} />
             <Route path="contact" element={<ContactUs />} />

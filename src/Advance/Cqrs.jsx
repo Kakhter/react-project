@@ -68,7 +68,7 @@ const Cqrs = () => {
 
         1. Create Command         
 
-        public record CreateProductCommand(
+            public record CreateProductCommand(
                 string Name,
                 decimal Price
             ) : IRequest<int>;
@@ -162,6 +162,9 @@ const Cqrs = () => {
 
                     </code>
                 </pre>
+
+                <img src='/CQRS.png' alt='CQRS' style={{ width: "100%", height: "100%" }} />
+
 
             </div>
         </>

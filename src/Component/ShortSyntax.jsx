@@ -180,6 +180,39 @@ const ShortSyntax = () => {
                         _db.tblCustomer.Update(customer);
                         _db.SaveChanges();
 
+--------------------------------------------------------------------------------------------------------
+                                            EF: Call Stored Procedure from Repository
+--------------------------------------------------------------------------------------------------------
+
+                        public class EmployeeRepository
+                        {
+                            private readonly AppDbContext _context;
+
+                            public EmployeeRepository(AppDbContext context)
+                            {
+                                _context = context;
+                            }
+
+                            public async Task<List<Employee>>
+                                GetEmployeesAsync()
+                            {
+                                return await _context.Employees
+                                    .FromSqlRaw("EXEC GetEmployees")
+                                    .ToListAsync();
+                            }
+
+                            public async Task AddEmployeeAsync(
+                                string name,
+                                string department)
+                            {
+                                await _context.Database
+                                    .ExecuteSqlRawAsync(
+                                        "EXEC AddEmployee @Name,@Department",
+                                        new SqlParameter("@Name", name),
+                                        new SqlParameter("@Department",
+                                                        department));
+                            }
+                        }
 
 
 

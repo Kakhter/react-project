@@ -6,6 +6,8 @@ const Architecture = () => {
         <>
             <div className="code_css">
                 <h1> Architecture</h1>
+
+                <img src="/Architecture.jpg" alt="Architecture" />
                 <pre>
                     <code> {`
         Architecture is the process of designing and structuring software systems to meet specific requirements, 
@@ -95,15 +97,15 @@ const Architecture = () => {
                 Application is split into independent services.
 
                 Plain Text
-                +------------+
-                | API Gateway|
-                +------------+
+                +----------------------+
+                | API Gateway (Ocelot) |
+                +----------------------+
                 |
                 +----------------+----------------+
-                | | |
-                v v v
+                |                |         |
+                v                v         v
                 +---------+ +---------+ +---------+
-                | Order | | Payment | | Profile |
+                | Order   | | Payment | | Profile |
                 | Service | | Service | | Service |
                 +---------+ +---------+ +---------+
                 | | |
@@ -299,10 +301,6 @@ const Architecture = () => {
                 Microservices Architecture
                 Event-Driven Architecture
                 Clean Architecture inside each service
-
-
-
-
 
         `}
                     </code>

@@ -84,17 +84,18 @@ button:focus-visible {
 pre {
   font-size: 1.2em;
 }
+
 li {
   font-weight: 500;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   padding: 2px;
-  
+
 }
 
 .box {
   background-color: rgb(242, 241, 244);
   border: 1px solid rgb(46, 45, 45);
   align-items: center;
-  padding:5px;
+  padding: 3px;
   text-align: center;
 }

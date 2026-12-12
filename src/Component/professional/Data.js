@@ -222,6 +222,36 @@ const ContractorAdvice = [
         pdfLink: "/resigned/contractorBills/Contractor_PaySlip_May_2026.pdf",
         emailLink: "/resigned/contractorBills/May_2026.msg",
         description: "Contractor NEFT May 2026"
+    },
+    {
+        id: 10,
+        pdfLink: "/resigned/contractorBills/NA.pdf",
+        emailLink: "/resigned/contractorBills/NA.pdf",
+        description: "Contractor NEFT June 2026----Not Available"
+    },
+    {
+        id: 11,
+        pdfLink: "/resigned/contractorBills/Contractor_PaySlip_July_2026.pdf",
+        emailLink: "/resigned/contractorBills/July_2026.msg",
+        description: "Contractor NEFT July 2026"
+    },
+    {
+        id: 12,
+        pdfLink: "/resigned/contractorBills/Contractor_PaySlip_Aug_2026.pdf",
+        emailLink: "/resigned/contractorBills/Aug_2026.msg",
+        description: "Contractor NEFT Aug 2026"
+    },
+    {
+        id: 13,
+        pdfLink: "/resigned/contractorBills/NA.pdf",
+        emailLink: "/resigned/contractorBills/NA.pdf",
+        description: "Contractor NEFT Sep 2026 -- Not Available"
+    },
+    {
+        id: 14,
+        pdfLink: "/resigned/contractorBills/Contractor_PaySlip_Oct_2026.pdf",
+        emailLink: "/resigned/contractorBills/Oct_2026.msg",
+        description: "Contractor NEFT Oct 2026"
     }
 ]
 

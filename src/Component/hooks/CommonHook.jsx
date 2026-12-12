@@ -49,7 +49,7 @@ const CommonHook = () => {
             "Khalid"
 
             ----------------------------------------------------------------                               
-                                            User-Context.jsx
+             User-Context.jsx
             ----------------------------------------------------------------                               
 
             import { createContext } from "react";
@@ -57,7 +57,7 @@ const CommonHook = () => {
             export default UserContext;
 
             ----------------------------------------------------------------                               
-                                            ComponentA.jsx
+             ComponentA.jsx
             ----------------------------------------------------------------                               
 
             import React, { createContext, useState } from "react";
@@ -86,7 +86,7 @@ const CommonHook = () => {
             export default ComponentA;
 
             ----------------------------------------------------------------
-                                            ComponentB.jsx
+             ComponentB.jsx
             ----------------------------------------------------------------
             import React, { createContext } from "react";
             import "./Component.css";
@@ -104,12 +104,11 @@ const CommonHook = () => {
             export default ComponentB;
 
             ----------------------------------------------------------------
-                                            ComponentC.jsx
+             ComponentC.jsx
             ----------------------------------------------------------------
             import React, { useContext } from "react";
             import "./Component.css";
             import ComponentD from "./ComponentD";
-            //import {UserContext} from "./ComponentA.jsx";
             import UserContext from "./User-Context";
 
             const ComponentC = () => {
@@ -128,11 +127,10 @@ const CommonHook = () => {
             export default ComponentC;
 
             ----------------------------------------------------------------
-                                            ComponentD.jsx
+             ComponentD.jsx
             ----------------------------------------------------------------
             import React, { useContext } from "react";
             import "./Component.css";
-            //import UserContext from "./ComponentA.jsx";
             import UserContext from "./User-Context";
 
             const ComponentD = () => {

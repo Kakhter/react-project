@@ -4,10 +4,19 @@ const Kafka = () => {
     return (
         <>
             <h1>Kafka Implementation</h1>
+
             <div className="code_css">
                 <pre>
                     <code>
                         {`  
+            What is Kafka?
+            --------------
+            Apache Kafka is a distributed event-streaming platform used to send, receive, store, and process large 
+            amounts of real-time data between applications.
+             
+            Think of Kafka as a high-speed messaging system that sits between applications and helps them communicate 
+            without being directly connected.
+            
             Project Directory: C:\\MyProject\\Kafka
             \\KafkaConsumer
             \\KafkaProducerAPI
@@ -33,9 +42,9 @@ const Kafka = () => {
 
             When implementing Kafka in .NET:
 
-           1. Create Kafka Topic.
-           2. Install Confluent.Kafka.
-           3. Create Producer.
+           1. Install Confluent.Kafka.
+           2. Create Producer.
+           3. Create Kafka Topic.
            4. Publish events to Topic. (Partitioning is optional but recommended for scalability)
            5. Create Consumer Group.
            6. Consume messages from Topic.
@@ -43,7 +52,20 @@ const Kafka = () => {
            8. Commit Offset after success.
            9. Make consumers idempotent to handle duplicate messages.
            10. Use partitions for scalability and consumer groups for load balancing.
+        `}
+                        <h3>Kafka Architecture:</h3>
+                        <br />
+                        <img src="/Kafka.png" alt="Kafka Architecture" style={{ width: "100%", height: "auto" }} />
 
+                        Kafka does not delete the message.
+                        Message remains:
+                        Offset 0 - OrderCreated
+                        Kafka only updates the consumer's offset:
+                        Consumer Offset = 1
+                        Next message to read = Offset 1
+
+
+                        {`
           ----------------------------IMPLEMENTATION----------------------------------------------
           docker-compose.yml
           ----------------------------------------------------------------------------------------

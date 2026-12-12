@@ -7,11 +7,13 @@ const SignalR = () => {
                 <h1> SignalR</h1>
                 <pre>
                     <code> {`
-        SignalR is a library for ASP.NET developers that simplifies the process of adding real-time web functionality to applications. 
-        It allows server-side code to push content to clients instantly as it becomes available, rather than having the server wait for a client to request new data.
+        SignalR is a library for ASP.NET developers that simplifies the process of adding real-time web functionality 
+        to applications. 
+        It allows server-side code to push content to clients instantly as it becomes available, rather than having the 
+        server wait for a client to request new data.
 
         -------------------------------------------------------------------------------------------------------
-                                            SignalR **
+                                            SignalR
         -------------------------------------------------------------------------------------------------------
         Create Hub Connection
         |
@@ -43,7 +45,6 @@ const SignalR = () => {
         Image 2:
 
                 React Client:
-                         
 
         Finally:
 
@@ -53,18 +54,18 @@ const SignalR = () => {
         Connection.invoke => Send message to the HUB using “SendMessage” method.
 
 
-
-
         `}
                     </code></pre>
             </div>
 
             Image-1: for SignalR<br />
             ChatHub.cs <br />
+            Run Application: dotnet run
+            <br />
             <img src='/SignalR-1.jpg' alt='SignalR-1' width={800} height={400} />
             <br />
-            Image-2: for SignalR<br />
-
+            Image-2: for SignalR for Client<br />
+            from .env file: VITE_HUB_URL=http://localhost:5000/hubs/chat <br />
 
             <img src='/SignalR-2.jpg' alt='SignalR-2' width={800} height={1000} />
 

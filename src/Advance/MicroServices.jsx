@@ -18,7 +18,7 @@ const MicroServices = () => {
 
                     Client
                     ↓
-                    API Gateway
+                    API Gateway (Ocelot)
                     ↓
                     Order Service
                     ↓
@@ -71,9 +71,21 @@ const MicroServices = () => {
                         ↓
                     HTTP Call
                     */
-                    var fallback = Policy<string>
+                        var fallback = Policy<string>
                             .Handle<Exception>()
                             .FallbackAsync("Fallback");
+
+                            //If all other policies fail and an exception reaches this policy, it returns "Fallback" 
+                            // as the result instead of throwing an exception.
+                        
+                        var breaker = Policy<string>
+                            .Handle<Exception>()
+                            .CircuitBreakerAsync(
+                                2,
+                                TimeSpan.FromSeconds(5));
+
+                            //Open circuit after 2 consecutive failures
+                            //Keep circuit open for 5 seconds
 
                         var retry = Policy<string>
                             .Handle<Exception>()
@@ -81,15 +93,13 @@ const MicroServices = () => {
                                 2,
                                 _ => TimeSpan.FromSeconds(1));
 
+                            //Retry 2 times with a 1-second delay between retries
+
                         var timeout = Policy.TimeoutAsync<string>(
                             3,
                             TimeoutStrategy.Pessimistic);
 
-                        var breaker = Policy<string>
-                            .Handle<Exception>()
-                            .CircuitBreakerAsync(
-                                2,
-                                TimeSpan.FromSeconds(5));
+                            //Cancels an operation if it takes longer than: 3 seconds to complete
 
                         var pipeline = Policy.WrapAsync(
                             fallback,
