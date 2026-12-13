@@ -150,7 +150,8 @@ const About = () => {
 
     mine Mi Pwd: Farhan@1972
     -----------------------------------------
-    HDFC Bank App: Pin: 0133
+    HDFC Bank App: Pin: 0172
+    HDFC: NFFarhat@09202608        LT
     -----------------------------------------
     SBI Bank ATM: Pin: 0133
     -----------------------------------------
