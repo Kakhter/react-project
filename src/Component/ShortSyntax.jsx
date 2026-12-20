@@ -215,6 +215,34 @@ const ShortSyntax = () => {
                             }
                         }
 
+--------------------------------------------------------------------------------------------------------
+                                            Linq Query
+--------------------------------------------------------------------------------------------------------  
+
+                      var filterEmp = empList
+                                    .Where(x => x.Age>8)
+                                    .GroupBy (x => new {x.Name,x.Age})
+                                    .Select (x=> new {
+                                        Name=x.Key.Name,
+                                        Age=x.Key.Age,
+                                        Count = x.Count()
+
+                                    });
+
+                        var total = empList.Count();
+
+                        var totalSalary = empList.Sum(e => e.Salary);
+
+                        var avgSalary = empList.Average(e => e.Salary);
+
+                        var maxSalary = empList.Max(e => e.Salary);
+
+                        var minSalary = empList.Min(e => e.Salary);
+--------------------------------------------------------------------------------------------------------            
+
+
+
+
 
 
 

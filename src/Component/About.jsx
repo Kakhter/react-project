@@ -151,7 +151,7 @@ const About = () => {
     mine Mi Pwd: Farhan@1972
     -----------------------------------------
     HDFC Bank App: Pin: 0172
-    HDFC: NFFarhat@09202608        LT
+    HDFC: NFFarhat@09202608        (OK:13dDEC2026)
     -----------------------------------------
     SBI Bank ATM: Pin: 0133
     -----------------------------------------
@@ -229,7 +229,7 @@ const About = () => {
     https://unifiedportal-mem.epfindia.gov.in/memberinterface/
     Uan No.
     100192917945
-    pwd:Farhan@092026 
+    pwd:Farhan@092026 (OK:13dDEC2026)
     </br>
     Electricity Bill: https://www.mobikwik.com/bescom-bangalore-electricity-bill-payment-online
     Khalid: 1789430955
