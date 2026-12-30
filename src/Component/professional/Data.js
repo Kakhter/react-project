@@ -252,6 +252,12 @@ const ContractorAdvice = [
         pdfLink: "/resigned/contractorBills/Contractor_PaySlip_Oct_2026.pdf",
         emailLink: "/resigned/contractorBills/Oct_2026.msg",
         description: "Contractor NEFT Oct 2026"
+    },
+    {
+        id: 14,
+        pdfLink: "/resigned/contractorBills/Contractor_PaySlip_Nov_2026.pdf",
+        emailLink: "/resigned/contractorBills/Nov_2026..msg",
+        description: "Contractor NEFT Nov 2026"
     }
 ]
 

@@ -149,11 +149,13 @@ const About = () => {
     Mi Account Nargish: Farhan@786 
 
     mine Mi Pwd: Farhan@1972
-    -----------------------------------------
+    ------------------khalid-----------------------
     HDFC Bank App: Pin: 0172
+    434815560205
     HDFC: NFFarhat@09202608        (OK:13dDEC2026)
     -----------------------------------------
     SBI Bank ATM: Pin: 0133
+    SBI: NFFarhat@12202608       (Ok: 23Dec2026)
     -----------------------------------------
     1. https://www.naukri.com/
 
