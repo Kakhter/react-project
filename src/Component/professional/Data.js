@@ -40,6 +40,16 @@ const Docs = [
 ]
 
 
+const Saksoft = [
+    {
+        id: 1,
+        pdfLink: "/Saksoft/SakSoft Offer Letter.pdf.pdf",
+        emailLink: "/Saksoft/Email_Saksoft_OfferLetter.pdf",
+        description: "Saksoft Offer Letter 4th Jan, 2027"
+    }
+]
+
+
 const Data = [
     {
         id: 1,
@@ -262,4 +272,4 @@ const ContractorAdvice = [
 ]
 
 
-export { Data, DataSalary, Consultant, AMAT, Docs, ContractorAdvice };  
+export { Data, DataSalary, Consultant, AMAT, Docs, ContractorAdvice, Saksoft };  

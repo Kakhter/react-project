@@ -5,6 +5,7 @@ import {
   DataSalary,
   AMAT,
   ContractorAdvice,
+  Saksoft
 } from "./Data.js";
 
 // import "/src/Component/azure/card.css";
@@ -18,6 +19,40 @@ const GyansysReg = () => {
         Download MSG File
       </a> */}
 
+      <h2>Saksoft Documents</h2>
+      <div>Welcome to the Saksoft Documents section</div>
+      <div className="gyancontainer">
+        {Saksoft.map(({ id, pdfLink, emailLink, description }) => {
+          return (
+            <div className="gyancard">
+              <div key={id}>
+                <div className="cardheader">
+                  Step: {id}
+                  {/* <img src={image} alt="image" width="50%" height="50%"></img> */}
+                </div>
+                <br />
+                <div className="carddescription">
+                  <b>Description:</b><br />{description}
+                </div>
+                <br />
+                <div className="card-container">
+                  <div className="cardlink">
+                    <a href={pdfLink} target="_blank">
+                      <span className="oval-text">PDF Link</span>
+                    </a>
+                  </div>
+                  <div className="cardlink">
+                    <a href={emailLink} download>
+                      <span className="oval-text">Email Download</span>
+                    </a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          );
+        })}
+      </div>
 
 
 
@@ -38,7 +73,7 @@ const GyansysReg = () => {
                 </div>
                 <br />
                 <div className="carddescription">
-                  <b>Description:</b> {description}
+                  <b>Description:</b> <br /> {description}
                 </div>
                 <br />
                 <div className="card-container">
@@ -72,7 +107,7 @@ const GyansysReg = () => {
                 </div>
                 <br />
                 <div className="carddescription">
-                  <b>Description:</b> {description}
+                  <b>Description:</b> <br />   {description}
                 </div>
                 <br />
                 <div className="cardlink">
@@ -86,7 +121,7 @@ const GyansysReg = () => {
         })}
       </div>
 
-      <h2>Gyansys Consultant Process</h2>
+      <h2>Gyansys Consultant Agreement (1 year i.e. till 31 Oct, 2026) Process</h2>
       <div className="gyancontainer">
         {Consultant.map(({ id, pdfLink, description }) => {
           return (
@@ -98,7 +133,7 @@ const GyansysReg = () => {
                 </div>
                 <br />
                 <div className="carddescription">
-                  <b>Description:</b> {description}
+                  <b>Description:</b> <br />    {description}
                 </div>
                 <br />
                 <div className="cardlink">
@@ -123,7 +158,7 @@ const GyansysReg = () => {
                 </div>
                 <br />
                 <div className="carddescription">
-                  <b>Description:</b> {description}
+                  <b>Description:</b> <br />   {description}
                 </div>
                 <br />
                 <div className="cardlink">
@@ -150,7 +185,7 @@ const GyansysReg = () => {
                 </div>
                 <br />
                 <div className="carddescription">
-                  <b>Description:</b> {description}
+                  <b>Description:</b> <br />    {description}
                 </div>
                 <br />
                 <div className="cardlink">
